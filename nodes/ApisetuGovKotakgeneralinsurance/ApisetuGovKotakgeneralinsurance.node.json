@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevApisetuGovKotakgeneralinsurance",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-kotakgeneralinsurance"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-kotakgeneralinsurance?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
