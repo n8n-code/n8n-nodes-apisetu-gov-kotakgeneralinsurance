@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-kotakgeneralinsurance",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Kotak Mahindra General Insurance policies: Health, Car, Two Wheeler, Group, Home.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-kotakgeneralinsurance",
